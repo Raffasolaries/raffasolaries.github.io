@@ -36,7 +36,7 @@
       "url": "https://resume.raffaelesollecito.org/",
       "name": "Raffaele Sollecito — Résumé",
       "inLanguage": "en",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-11-29",
       "isPartOf": { "@type": "WebSite", "@id": "https://raffaelesollecito.org/#website", "url": "https://raffaelesollecito.org/", "name": "Raffaele Sollecito" },
       "mainEntity": { "@id": "https://raffaelesollecito.org/#person" }
     },
@@ -54,7 +54,7 @@
       "telephone": "+41798700384",
       "nationality": { "@type": "Country", "name": "Italy" },
       "homeLocation": { "@type": "Place", "address": { "@type": "PostalAddress", "addressLocality": "Zürich", "addressRegion": "ZH", "addressCountry": "CH" } },
-      "worksFor": { "@type": "Organization", "name": "Kumokage GmbH", "url": "https://kumokage.com", "sameAs": ["https://www.linkedin.com/company/kumokage/"], "address": { "@type": "PostalAddress", "addressLocality": "Zürich", "addressCountry": "CH" } },
+      "worksFor": { "@type": "Organization", "@id": "https://kumokage.com/#organization", "name": "Kumokage GmbH", "url": "https://kumokage.com", "sameAs": ["https://www.linkedin.com/company/kumokage/"], "address": { "@type": "PostalAddress", "addressLocality": "Zürich", "addressCountry": "CH" } },
       "alumniOf": [
         { "@type": "CollegeOrUniversity", "name": "Università degli Studi di Verona", "url": "https://www.univr.it/" },
         { "@type": "CollegeOrUniversity", "name": "Università degli Studi di Perugia", "url": "https://www.unipg.it/" }
@@ -68,7 +68,7 @@
         { "@type": "EducationalOccupationalCredential", "name": "AWS Partner: Technical Accredited", "credentialCategory": "badge", "recognizedBy": { "@type": "Organization", "name": "Amazon Web Services" }, "url": "https://www.credly.com/badges/5c9c82af-b374-4e72-971f-a9e576007cca" }
       ],
       "knowsAbout": ["Amazon Web Services", "Cloud Architecture", "Cloud Security", "AWS Control Tower", "Landing Zones", "Amazon EKS", "Kubernetes", "Terraform", "AWS CDK", "CloudFormation", "Disaster Recovery", "Amazon Bedrock", "Agentic AI", "GitLab CI/CD", "Zero Trust Networking"],
-      "knowsLanguage": ["it", "en", "es", "de"],
+      "knowsLanguage": ["it", "en"],
       "sameAs": [
         "https://www.linkedin.com/in/raffasolaries",
         "https://github.com/Raffasolaries",
@@ -80,24 +80,48 @@
   ]
 }
 </script>
-<!-- Google Analytics 4: set GA_ID below (see raffaelesollecito.org/docs/seo-analytics-setup.md); no-op while placeholder. -->
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYWDVEFH2E"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-JYWDVEFH2E');
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 <style>
+  @font-face {
+    font-family: "Source Serif 4";
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+    src: url("fonts/source-serif-4-latin-600-normal.woff2") format("woff2");
+  }
+  @font-face {
+    font-family: "Source Serif 4";
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+    src: url("fonts/source-serif-4-latin-700-normal.woff2") format("woff2");
+  }
+  @font-face {
+    font-family: "Inter";
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    src: url("fonts/inter-latin-400-normal.woff2") format("woff2");
+  }
+  @font-face {
+    font-family: "Inter";
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+    src: url("fonts/inter-latin-500-normal.woff2") format("woff2");
+  }
+  @font-face {
+    font-family: "Inter";
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+    src: url("fonts/inter-latin-600-normal.woff2") format("woff2");
+  }
+
   /* ============================================================
-     Design tokens
+     Design tokens (dark Sumi desk on screen; crisp Washi/white A4 sheet for print)
      ============================================================ */
   :root{
-    --paper:#ffffff; --bg:#efece5;
+    --paper:#ffffff; --bg:#0e1217;
     --ink:#1a1f26; --ink-2:#3d444d; --ink-3:#4e5d6c;
     --rule:#d5dae0; --rule-soft:#e8ebef;
     --accent:#2f5d8a; --accent-soft:#e6edf4; --seal:#c5311d;
@@ -120,24 +144,25 @@
   p{margin:0 0 .6em}
 
   /* ============================================================
-     Toolbar (screen only)
+     Toolbar (screen only — dark Sumi matching raffaelesollecito.org & kumokage.com)
      ============================================================ */
   .toolbar{
-    position:sticky; top:0; z-index:10; background:rgba(233,236,239,.92);
-    backdrop-filter:saturate(1.2) blur(6px); border-bottom:1px solid var(--rule);
+    position:sticky; top:0; z-index:10; background:rgba(14,18,23,.94);
+    backdrop-filter:saturate(1.2) blur(8px); border-bottom:1px solid #26313e;
   }
   .toolbar .in{
-    max-width:var(--page-w); margin:0 auto; padding:9px 12px;
+    max-width:var(--page-w); margin:0 auto; padding:10px 12px;
     display:flex; align-items:center; justify-content:space-between; gap:12px;
   }
-  .toolbar .brand{font:600 .82rem/1 var(--sans); color:var(--ink-2); letter-spacing:.02em}
-  .toolbar .actions{display:flex; gap:8px}
+  .toolbar .brand{font:600 .8rem/1 var(--sans); color:#e9e6df; letter-spacing:.08em}
+  .toolbar .actions{display:flex; flex-wrap:wrap; gap:8px}
   .btn{
-    font:500 .8rem/1 var(--sans); padding:8px 12px; border-radius:6px; cursor:pointer;
-    border:1px solid var(--accent); color:var(--accent); background:#fff;
+    font:500 .78rem/1 var(--sans); padding:8px 12px; border-radius:6px; cursor:pointer;
+    border:1px solid #2b3644; color:#c6cfd9; background:#151b22; text-decoration:none;
   }
-  .btn.primary{background:var(--accent); color:#fff}
-  .btn:hover{filter:brightness(1.08)}
+  .btn:hover{border-color:#8fb4db; color:#e9e6df; text-decoration:none}
+  .btn.primary{background:#8fb4db; border-color:#8fb4db; color:#0e1217; font-weight:600}
+  .btn.primary:hover{background:#b3cde8; border-color:#b3cde8; color:#0e1217}
 
   /* ============================================================
      Sheet
@@ -302,7 +327,8 @@
   <div class="in">
     <span class="brand">RAFFAELE SOLLECITO · RÉSUMÉ</span>
     <div class="actions">
-      <a class="btn" href="https://www.raffaelesollecito.org" rel="me noopener">Full profile</a>
+      <a class="btn" href="https://kumokage.com/en" rel="noopener">Kumokage GmbH ↗</a>
+      <a class="btn" href="https://raffaelesollecito.org/en/" rel="me noopener">Full profile</a>
       <a class="btn" href="/Raffaele-Sollecito-Resume.pdf" download>PDF</a>
       <button class="btn primary" type="button" onclick="window.print()">Print</button>
     </div>
