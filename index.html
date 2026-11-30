@@ -36,7 +36,7 @@
       "url": "https://resume.raffaelesollecito.org/",
       "name": "Raffaele Sollecito — Résumé",
       "inLanguage": "en",
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-11-30",
       "isPartOf": { "@type": "WebSite", "@id": "https://raffaelesollecito.org/#website", "url": "https://raffaelesollecito.org/", "name": "Raffaele Sollecito" },
       "mainEntity": { "@id": "https://raffaelesollecito.org/#person" }
     },
@@ -189,8 +189,7 @@
     mask-image:radial-gradient(closest-side at 90% 10%, #000 30%, transparent 100%);
   }
   .mast > *{position:relative; z-index:1}
-  .mast .who{display:flex; align-items:flex-start; gap:12px}
-  .seal{flex:none; width:38px; height:38px; margin-top:2px}
+  .mast .who{display:block}
   .mast h1{
     font:700 26pt/1.05 var(--serif); letter-spacing:-.01em; margin:0 0 3pt; color:var(--ink);
   }
@@ -281,15 +280,20 @@
      ============================================================ */
   @media screen and (max-width:760px){
     body{font-size:15px}
+    .toolbar .in{flex-direction:column; align-items:flex-start; gap:8px; padding:10px 16px}
+    .toolbar .brand{font-size:.72rem; letter-spacing:.1em}
+    .toolbar .actions{width:100%; display:flex; flex-wrap:wrap; gap:6px}
+    .btn{padding:6px 10px; font-size:.74rem}
     .sheet{grid-template-columns:1fr; margin:0; box-shadow:none}
-    .mast{flex-direction:column; align-items:flex-start; padding:28px 22px 18px}
+    .mast{flex-direction:column; align-items:flex-start; gap:14px; padding:22px 18px 18px}
     .mast .contact{text-align:left; white-space:normal}
-    .mast h1{font-size:2rem}
-    aside{border-right:none; border-bottom:1px solid var(--rule); padding:22px; order:2}
-    main{padding:22px; order:1}
+    .mast h1{font-size:1.95rem}
+    aside{border-right:none; border-bottom:1px solid var(--rule); padding:20px 18px; order:2}
+    main{padding:20px 18px; order:1}
     .job header,.proj header{flex-direction:column; align-items:flex-start; gap:2px}
     .job .when,.proj .when{text-align:left}
-    aside section{margin-bottom:22px}
+    aside section{margin-bottom:20px}
+    main section{margin-bottom:22px}
   }
 
   /* ============================================================
@@ -340,12 +344,9 @@
   <!-- ===================== MASTHEAD ===================== -->
   <header class="mast">
     <div class="who">
-      <svg class="seal" viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="14" fill="#0a0d12" stroke="#283444" stroke-width="1.5"/><circle cx="32" cy="31" r="19.5" fill="none" stroke="#8fb4db" stroke-opacity=".46" stroke-width="1.4"/><path d="M17.2 25.2 A 16 16 0 0 1 46.8 25.2 A 18.5 18.5 0 0 0 17.2 25.2 Z" fill="#8fb4db" fill-opacity=".92"/><path d="M32 39.5 L26.5 33.5 C22 33.5 17.5 36.5 15 41 C15.2 35.5 13 31 8 28.5 C12 25 14 20.5 12 14.5 C18 20.5 24 24.5 32 25.5 C40 24.5 46 20.5 52 14.5 C50 20.5 52 25 56 28.5 C51 31 48.8 35.5 49 41 C46.5 36.5 42 33.5 37.5 33.5 Z" fill="#e9e6df"/><path d="M32 42 L35.2 48 L32 54.5 L28.8 48 Z" fill="#c5311d"/><path d="M32 26.2 L35 31.8 L32 37.2 L29 31.8 Z" fill="#0a0d12"/><path d="M32 28.2 L33.7 31.8 L32 35.2 L30.3 31.8 Z" fill="#c5311d"/><path d="M32 7 L33.1 10.7 L36.8 11.8 L33.1 12.9 L32 16.6 L30.9 12.9 L27.2 11.8 L30.9 10.7 Z" fill="#e9e6df"/></svg>
-      <div>
       <h1>Raffaele Sollecito</h1>
       <p class="title">Principal Cloud Solutions Architect &nbsp;·&nbsp; Founder, Kumokage GmbH</p>
       <p class="sub">Zürich, Switzerland &nbsp;·&nbsp; Swiss &amp; EU engagements &nbsp;·&nbsp; Italian citizen</p>
-      </div>
     </div>
     <div class="contact">
       <a href="mailto:raffaele.sollecito@kumokage.com">raffaele.sollecito@kumokage.com</a><br />
